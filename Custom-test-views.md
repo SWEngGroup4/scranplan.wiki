@@ -3,9 +3,7 @@ If you want to create a new test view or don't know how to navigate to a given a
 ```
 public enum HiddenViews {
     
-    LAYOUT_DESIGNER("AccioLayoutDesign2020", LayoutDesigner.class),
-    PRESENTATION("AccioPresentation2020", Presentation.class);
-
+    LOGIN("AccioLogin2020", Login.class),
 
     private String usernamekeyWord;
     private Class<?> classDestination;
