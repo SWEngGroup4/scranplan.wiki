@@ -1,5 +1,3 @@
-_Note the following dosen't currently work if data has to be transferred via the Intent. It would be very easy to modify to allow this though._
-
 If you want to create a new test view or don't know how to navigate to a given activity then the following will be of some use.
 
 ```
@@ -90,5 +88,5 @@ Replacing....
 * KEYWORD > The keyword to be typed in order to enter this new test activity
 * THREAD_SLEEP_TIME > Probably keep at 4000. (4s). Used so firebase has time to update.
 
-
+_Note the following dosen't currently work if data has to be transferred via the Intent. It would be very easy to modify to allow this though._
 
