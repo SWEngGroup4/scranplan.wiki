@@ -1,3 +1,5 @@
+_Note the following dosen't currently work if data has to be transferred via the Intent. It would be very easy to modify to allow this though._
+
 If you want to create a new test view or don't know how to navigate to a given activity then the following will be of some use.
 
 ```
