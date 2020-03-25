@@ -30,6 +30,13 @@ public enum HiddenViews {
 What this allows us to do is set a _'keyword'_ that when typed into the _'username'_ slot in the profile settings screen instead navigates to that chosen activity.
 
 This eliminates the use of a button and by default Profile Settings handles these enumerations like a champ.
+To add a new keyword and class location simply add something in the same format as the following to the enum class...
+
+NAME([keyword], [class name].class),
+replacing:
+* NAME > Name of your new enumeration value
+* [keyword] > the keyword that has to be entered to enter this new activity
+* [class name] the location of this class.
 
 To include this new link in your tests simply add the following code:
 
