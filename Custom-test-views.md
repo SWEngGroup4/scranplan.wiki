@@ -1,6 +1,7 @@
 If you want to create a new test view or don't know how to navigate to a given activity then the following will be of some use.
 
-`public enum HiddenViews {
+`
+public enum HiddenViews {
     
     LAYOUT_DESIGNER("AccioLayoutDesign2020", LayoutDesigner.class),
     PRESENTATION("AccioPresentation2020", Presentation.class);
@@ -22,7 +23,8 @@ If you want to create a new test view or don't know how to navigate to a given a
     public Class<?> getClassDestination() {
         return classDestination;
     }
-}`
+}
+`
 
 **The following is the enumeration class located in Helper > HiddenViews.**
 What this allows us to do is set a _'keyword'_ that when typed into the _'username'_ slot in the profile settings screen instead navigates to that chosen activity.
@@ -31,7 +33,8 @@ This eliminates the use of a button and by default Profile Settings handles thes
 
 To include this new link in your tests simply add the following code:
 
-`@Before
+`
+@Before
     public void setUp() throws InterruptedException {
 
         // Test credentials & keyword
@@ -71,7 +74,8 @@ To include this new link in your tests simply add the following code:
                 .perform(click());
 
         Thread.sleep(THREAD_SLEEP_TIME/4);
-    }`
+    }
+`
 
 Replacing....
 * TEST_EMAIL > your own test email address, IE jb2200@york.ac.uk
