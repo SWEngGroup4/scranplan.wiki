@@ -34,7 +34,7 @@ NAME([keyword], [class name].class),
 replacing:
 * NAME > Name of your new enumeration value
 * [keyword] > the keyword that has to be entered to enter this new activity
-* [class name] the location of this class.
+* [class name] > the location of the new activity class.
 
 To include this new link in your tests simply add the following code:
 
