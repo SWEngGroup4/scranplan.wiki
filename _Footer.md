@@ -1,1 +1,0 @@
-Note the following dosen't currently work if data has to be transferred via the Intent. It would be very easy to modify to allow this though.
