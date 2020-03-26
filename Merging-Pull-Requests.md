@@ -2,7 +2,7 @@
 Once a feature has been completed, open a pull request on your branch. This is done by going to:[https://github.com/SWEngGroup4/scranplan/pulls](https://github.com/SWEngGroup4/scranplan/pulls) and clicking on the green new pull request button. Select which branch you want to compare (the one you've been working on) and open the pull request.
 
 # Rebasing, Merging and Peer Review
-This section will cover all the necessary steps to merge the pull request into the master branch.
+This section will cover all the necessary steps to merge the pull request into the master branch. Any issues please contact **@Nathan** in the first instance.
 ## Rebasing
 1. Before merging or peer review code should be rebased onto the master. This can be done in the [GitHub Desktop App](https://desktop.github.com/). This moves the changes from being on their own branch to being put on top of the master and makes the job of merging alot easier!
 2. During rebasing there **WILL** be merging issues, these need to be resolved manually and once any issues are resolved the app **MUST** be tested before pushing back to github. All local tests in android studio should also be re-run.
